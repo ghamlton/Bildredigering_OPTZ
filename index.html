@@ -22,11 +22,28 @@
     </header>
 
     <main class="indexmain">
-        <img class="hero" src="images/header.png" alt="Hero-bild">
+        <picture>
+            <source srcset="images/header.avif" type="image/avif">
+            <img class="hero" src="images/header.png" alt="Hero-bild">
+        </picture>
+        
         <section class="indexgallery">
-            <img src="images/bildserie001_EDIT.jpg" alt="Bildserie bild 1">
-            <img src="images/bildserie004_EDITED.jpg" alt="Bildserie bild 2">
-            <img src="images/bildserie019_EDIT.jpg" alt="Bildserie bild 3">
+
+            <picture>
+                <source srcset="images/bildserie001_EDIT.avif" type="image/avif">
+                <img src="images/bildserie001_EDIT.jpg" alt="Bildserie bild 1" loading="lazy">
+            </picture>
+
+            <picture>
+                <source srcset="images/bildserie004_EDITED.avif" type="image/avif">
+                <img src="images/bildserie004_EDITED.jpg" alt="Bildserie bild 2" loading="lazy">
+            </picture>
+
+            <picture>
+                <source srcset="images/bildserie019_EDIT.avif" type="image/avif">
+                <img src="images/bildserie019_EDIT.jpg" alt="Bildserie bild 3" loading="lazy">
+            </picture>
+            
         </section>
         <h1>Varför existerar denna hemsida?</h1>
         <p>Denna sida existerar p.g.a laboration 1.2 inom grafisk teknik för webb. Syftet med uppgiften var att redigera bilder med bildbehandlingsprogram, samt att skapa logotyper/ikoner och en hero-bild. Dessa bilder skulle sen tillämpas på en hemsida. För denna laboration har jag använt GIMP för att redigera bilderna för bildgalleriet. Logotypen skapades med Inkscape som en vektoriserad bild s.k svg. Ikonerna som kallas favicon skapades från logotypen med en sida som heter RealFaviconGenerator.</p>

@@ -7,6 +7,8 @@ body{
 
 p{
     font-family: "Commissioner";
+    line-height: 1.7;
+    max-width: 65ch;
 }
 
 .hero{
@@ -170,7 +172,7 @@ li a:hover{
 }
 
 .indexgallery img{
-    width: 30%;
+    width: 100%;
 }
 
 #gallery{
