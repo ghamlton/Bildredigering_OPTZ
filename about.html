@@ -21,7 +21,11 @@
     </header>
 
     <main class="aboutmain">
-        <img class="portrait" src="images/portrait.png" alt="Bild av mig själv">
+        <picture>
+            <source srcset="images/portrait.avif" type="image/avif">
+            <img class="portrait" src="images/portrait.png" alt="Bild av mig själv" loading="lazy">
+        </picture>
+        
         <h1>Vem är jag?</h1>
         <p>Hej! Jag heter Gabriel Hamilton och är 23 år gammal i skrivande stund. Just nu håller jag på att plugga webbutveckling, och denna hemsida är del av en laboration inom "Grafisk teknik för webb". Har nog inte mycket mer att skriva...</p>
     </main>
